@@ -1,0 +1,16 @@
+[package]
+name = "ovpn-select"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+ratatui = "0.28"
+crossterm = "0.28"
+clap = { version = "4.5", features = ["derive", "env"] }
+anyhow = "1.0"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+strip = true

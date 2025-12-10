@@ -1,0 +1,11 @@
+# OpenVPN profiles directory (contains sensitive credentials)
+profiles/
+
+# Rust build artifacts
+/target/
+Cargo.lock
+
+
+# Added by cargo
+
+/target
